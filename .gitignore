@@ -1,0 +1,10 @@
+settings.ini
+*.sqlite
+*.db
+*.bak
+__pycache__/
+*.py[cod]
+.venv/
+build*/
+dist*/
+*.exe
